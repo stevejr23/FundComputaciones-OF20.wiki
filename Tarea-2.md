@@ -31,15 +31,8 @@ En el sistema binario, las cifras que componen el número multiplican a las pote
 
 Por ejemplo, para pasar a binario un número decimal, empezamos por la derecha y vamos multiplicando cada cifra por las sucesivas potencias de 2, avanzando hacia la izquierda:
 
-101102 = 0 · 1 +  1 · 2 + 1 · 4 + 0 · 8 + 1 · 16 =  2 + 4 + 16 = 2210
+<img src="https://raw.githubusercontent.com/stevejr23/FundComputaciones-OF20/master/Binario%20decimal1.png" width="355">
 
-1102 = 0 · 1 + 1 · 2 + 1 · 4 = 2 + 4 = 610
-EJEMPLOS
- 
-  11101011= 235.
-
-8421 
-1×8 + 0x4 + 1×2 + 0x1 = 10
 ## 3. OPERACIONES CON NÚMEROS BINARIOS
 ### Suma de números Binarios
 Las posibles combinaciones al sumar dos bits son
@@ -61,43 +54,22 @@ Las posibles combinaciones al sumar dos bits son
 
      1000001010
 Operamos como en el sistema decimal: comenzamos a sumar desde la derecha, en nuestro ejemplo, 1 + 1 = 10, entonces escribimos 0 en la fila del resultado y llevamos 1 (este "1" se llama  arrastre). A continuación se suma el acarreo a la siguiente columna: 1 + 0 + 0 = 1, y seguimos hasta terminar todas la columnas (exactamente como en decimal).
- 
+
+<img src="https://raw.githubusercontent.com/stevejr23/FundComputaciones-OF20/master/Suma.png" width="200"> 
+
 ### Producto de números binarios
 El algoritmo del producto en binario es igual que en números decimales; aunque se lleva cabo con más sencillez, ya que el 0 multiplicado por cualquier número da 0, y el 1 es el elemento neutro del producto.
 Por ejemplo, multipliquemos 10110 por 1001:
-        10110       
-          1001                    
-    —————————          
-         10110               
-        00000                
-       00000                
-     10110                
-    —————————           
-     11000110
- 
+
+<img src="https://raw.githubusercontent.com/stevejr23/FundComputaciones-OF20/master/Producto.png" width="150">
+<img src="https://raw.githubusercontent.com/stevejr23/FundComputaciones-OF20/master/Producto1.png" width="150">
+
 ### División de números binarios
 La división en binario es similar a la decimal, la única diferencia es que a la hora de hacer las restas, dentro de la división, estas deben ser realizadas en binario. Por ejemplo, vamos a dividir 100010010 (274) entre 1101 (13):
- 100010010 |1101
-            ——————
-- 0000      010101
-———————
- 10001
-- 1101
-———————
-  01000
- - 0000
- ———————
-   10000
-  - 1101
-  ———————
-    00111
-   - 0000
-   ———————
-     01110
-    - 1101
-    ———————
-     00001
- 
+
+<img src="https://raw.githubusercontent.com/stevejr23/FundComputaciones-OF20/master/Division.png" width="150">
+
+<img src="https://raw.githubusercontent.com/stevejr23/FundComputaciones-OF20/master/division-numeros-binarios-300x165.png" width="200">
  
 ### Resta de números binarios
 El algoritmo de la resta en binario es el mismo que en el sistema decimal. Pero conviene repasar la operación de restar en decimal para comprender la operación binaria, que es más sencilla. Los términos que intervienen en la resta se llaman minuendo, sustraendo y diferencia.
@@ -112,4 +84,5 @@ Las restas básicas 0-0, 1-0 y 1-1 son evidentes:
 
 0 - 1 = no cabe o se pide prestado al próximo.
  
-
+<img src="https://raw.githubusercontent.com/stevejr23/FundComputaciones-OF20/master/Resta.png" width="150">
+ 
