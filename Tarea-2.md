@@ -21,45 +21,60 @@ Ejemplo:
  
 ## 2. CONVERSIÓN DE BINARIO A DECIMAL
 En sistema decimal, las cifras que componen un número son las cantidades que están multiplicando a las distintas potencias de diez (10, 100, 1000, 10000, etc.)
+
 Por ejemplo, 745 = 7 · 100 + 4 · 10 + 5 · 1
 O lo que es lo mismo: 745 = 7 · 102 + 4 · 101 + 5 · 100
 En el sistema binario, las cifras que componen el número multiplican a las potencias de dos (1, 2, 4, 8, 16,….)
+
          20=1, 21=2, 22=4, 23=8, 24=16, 25=32, 26=64, ...
+
 Por ejemplo, para pasar a binario un número decimal, empezamos por la derecha y vamos multiplicando cada cifra por las sucesivas potencias de 2, avanzando hacia la izquierda:
+
 101102 = 0 · 1 +  1 · 2 + 1 · 4 + 0 · 8 + 1 · 16 =  2 + 4 + 16 = 2210
+
 1102 = 0 · 1 + 1 · 2 + 1 · 4 = 2 + 4 = 610
 EJEMPLOS
  
   11101011= 235.
+
 8421 
 1×8 + 0x4 + 1×2 + 0x1 = 10
 ## 3. OPERACIONES CON NÚMEROS BINARIOS
-Suma de números Binarios
+### Suma de números Binarios
 Las posibles combinaciones al sumar dos bits son
+
 0 + 0 = 0
+
+
 0 + 1 = 1
+
 1 + 0 = 1
+
 1 + 1 = 10
+
       100110101
+
     +  11010101
+
     ———————————
+
      1000001010
 Operamos como en el sistema decimal: comenzamos a sumar desde la derecha, en nuestro ejemplo, 1 + 1 = 10, entonces escribimos 0 en la fila del resultado y llevamos 1 (este "1" se llama  arrastre). A continuación se suma el acarreo a la siguiente columna: 1 + 0 + 0 = 1, y seguimos hasta terminar todas la columnas (exactamente como en decimal).
  
-## Producto de números binarios
+### Producto de números binarios
 El algoritmo del producto en binario es igual que en números decimales; aunque se lleva cabo con más sencillez, ya que el 0 multiplicado por cualquier número da 0, y el 1 es el elemento neutro del producto.
 Por ejemplo, multipliquemos 10110 por 1001:
         10110       
-         1001                    
+          1001                    
     —————————          
-        10110               
+         10110               
+        00000                
        00000                
-      00000                
      10110                
     —————————           
      11000110
  
-## División de números binarios
+### División de números binarios
 La división en binario es similar a la decimal, la única diferencia es que a la hora de hacer las restas, dentro de la división, estas deben ser realizadas en binario. Por ejemplo, vamos a dividir 100010010 (274) entre 1101 (13):
  100010010 |1101
             ——————
@@ -83,12 +98,17 @@ La división en binario es similar a la decimal, la única diferencia es que a l
      00001
  
  
-## Resta de números binarios
+### Resta de números binarios
 El algoritmo de la resta en binario es el mismo que en el sistema decimal. Pero conviene repasar la operación de restar en decimal para comprender la operación binaria, que es más sencilla. Los términos que intervienen en la resta se llaman minuendo, sustraendo y diferencia.
+
 Las restas básicas 0-0, 1-0 y 1-1 son evidentes:
+
 0 - 0 = 0
+
 1 - 0 = 1
+
 1 - 1 = 0
+
 0 - 1 = no cabe o se pide prestado al próximo.
  
 
