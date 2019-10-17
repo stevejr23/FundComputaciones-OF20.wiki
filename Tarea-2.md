@@ -17,7 +17,8 @@ Al igual que otras civilizaciones mesoamericanas, los mayas utilizaban un sistem
 ## 1.-CONVERSIÓN DE DECIMAL A BINARIO
 Para hacer la conversión de decimal a binario, hay que ir dividiendo el número decimal entre dos y anotar en una columna a la derecha el resto (un 0 si el resultado de la división es par y un 1 si es impar).
 Ejemplo:
- 
+
+<img src="https://raw.githubusercontent.com/stevejr23/FundComputaciones-OF20/master/Decimal%20a%20Binario.png" width="225">
  
 ## 2. CONVERSIÓN DE BINARIO A DECIMAL
 En sistema decimal, las cifras que componen un número son las cantidades que están multiplicando a las distintas potencias de diez (10, 100, 1000, 10000, etc.)
@@ -26,7 +27,7 @@ Por ejemplo, 745 = 7 · 100 + 4 · 10 + 5 · 1
 O lo que es lo mismo: 745 = 7 · 102 + 4 · 101 + 5 · 100
 En el sistema binario, las cifras que componen el número multiplican a las potencias de dos (1, 2, 4, 8, 16,….)
 
-         20=1, 21=2, 22=4, 23=8, 24=16, 25=32, 26=64, ...
+<img src="https://raw.githubusercontent.com/stevejr23/FundComputaciones-OF20/master/Binario%20decimal.png" width="225">
 
 Por ejemplo, para pasar a binario un número decimal, empezamos por la derecha y vamos multiplicando cada cifra por las sucesivas potencias de 2, avanzando hacia la izquierda:
 
