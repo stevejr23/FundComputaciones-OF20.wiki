@@ -1,16 +1,20 @@
 # Sistemas de numeración
 Se conoce como un sistema de numeración un conjunto finito de símbolos que se emplea
 con algún método para asignar numerales, o símbolos numéricos, a los números. Hay diversos sistemas que han sido, o son actualmente empleados.
+
 Un sistema de numeración es un conjunto de símbolos y reglas de generación que permiten construir todos los números válidos. Un sistema de numeración puede representarse como: o
 N = (S, R)
 Donde:
-•	N es el sistema de numeración considerado (p.ej. decimal, binario, hexadecimal, etc.).
-•	S es el conjunto de símbolos permitidos en el sistema. En el caso del sistema decimal son {0,1,...9}; en el binario son {0,1}; en el octal son {0,1,...7}; en el hexadecimal son {0,1,...9, A, B, C, D, E, F}.
-•	R son las reglas que nos indican qué números y qué operaciones son válidos en el sistema, y cuáles no. En un sistema de numeración posicional las reglas son bastante simples, que la numeración romana requiere reglas algo más elaboradas.
+* N es el sistema de numeración considerado (p.ej. decimal, binario, hexadecimal, etc.).
+* S es el conjunto de símbolos permitidos en el sistema. En el caso del sistema decimal son {0,1,...9}; en el binario son {0,1}; en el octal son {0,1,...7}; en el hexadecimal son {0,1,...9, A, B, C, D, E, F}.
+* R son las reglas que nos indican qué números y qué operaciones son válidos en el sistema, y cuáles no. En un sistema de numeración posicional las reglas son bastante simples, que la numeración romana requiere reglas algo más elaboradas.
+
 Estas reglas son diferentes, para cada sistema de numeración considerado, pero una regla común a todos es que para construir números válidos en un sistema de numeración determinado sólo se pueden utilizar los símbolos permitidos en ese sistema.
+
 Estos son los más antiguos, se usaban por ejemplo los dedos de la mano para representar la cantidad cinco y después se hablaba de cuántas manos se tenía. También se sabe que se usaba cuerdas con nudos para representar cantidad. Tiene mucho que ver con la coordinabilidad entre conjuntos. Entre ellos están los sistemas del antiguo Egipto, el sistema de numeración romana, y los usados en Mesoamérica por mayas, aztecas y otros pueblos.
+
 Al igual que otras civilizaciones mesoamericanas, los mayas utilizaban un sistema de numeración de raíz mixta de base 20 (vigesimal). También los mayas preclásicos desarrollaron independientemente el concepto de cero (existen inscripciones datadas hacia el año 36 a. C. que así lo atestiguan).
-1.-CONVERSIÓN DE DECIMAL A BINARIO
+## 1.-CONVERSIÓN DE DECIMAL A BINARIO
 Para hacer la conversión de decimal a binario, hay que ir dividiendo el número decimal entre dos y anotar en una columna a la derecha el resto (un 0 si el resultado de la división es par y un 1 si es impar).
 Ejemplo:
  
