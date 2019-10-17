@@ -49,24 +49,40 @@ Fin
 ## 2.- Proponer 3 algoritmos de problemas matemáticos 
 ### 1. Se necesita obtener el promedio simple de un estudiante a partir de sus 3 notas parciales 
 Datos: 
+
 Promedio.- ?
+
 N1.- 8
+
 N2.- 6.5
+
 N3.- 7.5
+
 Respuesta
+
 P= (8+ 6.5+ 7.5)/3
+
 P= 7.33
 ### 2. Se desea calcular la distancia recorrida por un automóvil que tiene una velocidad de 112 km/h durante un tiempo de 3 horas
- Datos:
+Datos:
+
 Velocidad constante (112 km/h)
+
 Tiempo (3 horas)
+
 Distancia recorrida (m?)
+
 Respuesta
+
 D= V*T 
+
 D= 112 * 3
+
 D= 336 m
 ### 3. Un helicóptero despega verticalmente 8 metros, luego se desplaza horizontalmente 6 metros. La distancia desde el punto de despegue hasta el punto final es:
 8^(2 )+6^2
+
 √(64+36)
+
 √100 =10 
            
