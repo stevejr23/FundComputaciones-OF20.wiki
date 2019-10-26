@@ -14,3 +14,9 @@
 <img src="https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Tarea4/Tarea%204%20extraclase.png?raw=true" width="490">
 <img src="https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Tarea4/Tarea%204%20extraclase1.png?raw=true" width="490">
 <img src="https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Tarea4/Tarea%204%20extraclase2.png?raw=true" width="490">
+
+![parte 2](https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Tarea4/parte%202%20tarea4.png?raw=true)
+
+Ejercicio 2 regla de 3 simple
+
+![parte2.1](https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Tarea4/parte3%20tarea4.png?raw=true)
