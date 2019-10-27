@@ -1,0 +1,1 @@
+![Img1](https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Laboratorio7/PSlnt.png?raw=true)
