@@ -1,4 +1,4 @@
-1. Ingresar el link de la página para poder descargar Python 
+1. Ingresar el link de la página para poder descargar PSeInt
 ![Img1](https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Laboratorio7/PSlnt.png?raw=true)
 2. Hacer Click donde dice Descargar
 ![Img2](https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Laboratorio7/PSlnt2.png?raw=true)
