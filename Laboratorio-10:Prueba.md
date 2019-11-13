@@ -1,0 +1,8 @@
+![Ejercicio21](https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Laboratorio10/ejercicio%2021.png)
+![Enunciado23](https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Laboratorio10/enunciado%2023.png)
+![Ejercicio231](https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Laboratorio10/ejercicio%2023.1.png)
+![ejercicio23](https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Laboratorio10/ejercicio%2023.png?raw=true)
+![enunciado24](https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Laboratorio10/enunciado%2024.png)
+![ejercicio24](https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Laboratorio10/ejercicio%2024.png)
+![enunciado25](https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Laboratorio10/enunciado%2025.png)
+![ejercicio25](https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Laboratorio10/ejercicio%2025.png)
