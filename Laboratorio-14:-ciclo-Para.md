@@ -1,4 +1,4 @@
-27. Escriba un algoritmo que calcule y visualice el más grande, el más pequeño y la media de N números. El valor de N se solicitara al principio del algoritmo y los números serán introducidos por el usuario.
+## 27. Escriba un algoritmo que calcule y visualice el más grande, el más pequeño y la media de N números. El valor de N se solicitara al principio del algoritmo y los números serán introducidos por el usuario.
 Entrada: 123235
 
 Salida: Media: 2.66, Mayor: 5, Menor: 1
@@ -58,7 +58,7 @@ med<- sum / n
 
 <<”La media es: “, +med
 
-29. Calcule el factorial de un número leído utilizando las sentencias Mientras que y Para.
+## 29. Calcule el factorial de un número leído utilizando las sentencias Mientras que y Para.
 Entrada: 5
 
 Salida: 120
@@ -105,7 +105,7 @@ Fin_Para
 
 <<”El factorial del número es: “, +fact
 
-36. Construya un algoritmo que reciba como datos de entrada n números enteros y regrese como dato de salida el mayor de estos números.
+## 36. Construya un algoritmo que reciba como datos de entrada n números enteros y regrese como dato de salida el mayor de estos números.
 Entrada: 46273
 
 Salida: El número mayor es: 7
