@@ -35,7 +35,6 @@ superaMedia
 
 	             noSuperaMedia<- nota[i]
  Fin_Si
-
 Fin_Para
 
 <<”No superan la media: “, +noSuperanMedia, “notas. Si superan la media: “, +superanMedia, “notas. ”
