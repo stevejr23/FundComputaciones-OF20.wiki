@@ -1,5 +1,10 @@
 ## 23
-
+![ejercicio 23](https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Lab14/Ejercicio23%20(1).png?raw=true)
+![ejercicio231](https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Lab14/Ejercicio23%20(2).png?raw=true)
+![ejercicio232](https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Lab14/Ejercicio23%20(3).png?raw=true)
+![ejercicio233](https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Lab14/Ejercicio23%20(4).png?raw=true)
+![ejercicio234](https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Lab14/Ejercicio23%20(5).png?raw=true)
+![ejercicio224](https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Lab14/Ejercicio23%20(6).png?raw=true)
 ## 27. Escriba un algoritmo que calcule y visualice el más grande, el más pequeño y la media de N números. El valor de N se solicitara al principio del algoritmo y los números serán introducidos por el usuario.
 Entrada: 123235
 
