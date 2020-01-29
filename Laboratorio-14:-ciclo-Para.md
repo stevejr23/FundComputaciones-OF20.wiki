@@ -1,3 +1,5 @@
+## 23
+
 ## 27. Escriba un algoritmo que calcule y visualice el más grande, el más pequeño y la media de N números. El valor de N se solicitara al principio del algoritmo y los números serán introducidos por el usuario.
 Entrada: 123235
 
