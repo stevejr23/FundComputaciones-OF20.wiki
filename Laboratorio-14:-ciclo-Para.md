@@ -1,9 +1,30 @@
+![ejerc](https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Lab14/ejercio1.png?raw=true)
+![ejer](https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Lab14/ejercio2.png?raw=true)
 ## 23
+### a
 ![ejercicio 23](https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Lab14/Ejercicio23%20(1).png?raw=true)
+### b
 ![ejercicio232](https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Lab14/Ejercicio23%20(3).png?raw=true)
+### c
 ![ejercicio233](https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Lab14/Ejercicio23%20(4).png?raw=true)
+### d
 ![ejercicio234](https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Lab14/Ejercicio23%20(5).png?raw=true)
+### e
 ![ejercicio224](https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Lab14/Ejercicio23%20(6).png?raw=true)
+![ejercio24](https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Lab14/Ejercicio23%20(6.5).png?raw=true)
+## 25
+### a  
+![nose](https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Lab14/Ejercicio25%20(1).png?raw=true)
+### b 
+![nose](https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Lab14/Ejercicio25%20(2).png?raw=true)
+### c  
+![nose](https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Lab14/Ejercicio25%20(3).png?raw=true)
+### d  
+![nose](https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Lab14/Ejercicio25%20(4).png?raw=true)
+### e  
+![nose](https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Lab14/Ejercicio25%20(5).png?raw=true)
+### f 
+![nose](https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Lab14/Ejercicio25%20(6).png?raw=true)
 ## 27. Escriba un algoritmo que calcule y visualice el más grande, el más pequeño y la media de N números. El valor de N se solicitara al principio del algoritmo y los números serán introducidos por el usuario.
 Entrada: 123235
 
