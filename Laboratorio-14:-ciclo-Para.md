@@ -1,6 +1,5 @@
 ## 23
 ![ejercicio 23](https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Lab14/Ejercicio23%20(1).png?raw=true)
-![ejercicio231](https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Lab14/Ejercicio23%20(2).png?raw=true)
 ![ejercicio232](https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Lab14/Ejercicio23%20(3).png?raw=true)
 ![ejercicio233](https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Lab14/Ejercicio23%20(4).png?raw=true)
 ![ejercicio234](https://github.com/stevejr23/FundComputaciones-OF20/blob/master/Lab14/Ejercicio23%20(5).png?raw=true)
